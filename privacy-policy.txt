@@ -1,0 +1,36 @@
+Privacy Policy for XOR VPN
+
+Last updated: June 2026
+
+XOR VPN ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "App").
+
+1. Information We Collect
+We do not require you to create an account or provide any personal information to use the basic features of the App. 
+
+Automatically Collected Information:
+When you use the App, we may collect certain information automatically, including:
+- Device Information: We may collect information about your mobile device, including device model, operating system version, unique device identifiers, and mobile network information.
+- Usage Data: We may collect information about how you interact with the App, such as features used, time spent, and crash reports.
+
+2. VPN Services and VPN Gate
+Our App utilizes the public API provided by VPN Gate (vpngate.net) to provide VPN connections. 
+- We do NOT log, store, or monitor your browsing history, destination of traffic, data content, or DNS queries.
+- Please note that the VPN servers you connect to are hosted by volunteers worldwide through the VPN Gate project. While we do not log your traffic, the individual volunteer server administrators may have their own logging policies as dictated by the VPN Gate project rules. We recommend reviewing the VPN Gate privacy policy at vpngate.net.
+
+3. Third-Party Services (Google AdMob)
+We use Google AdMob to serve advertisements in the App. 
+- Google AdMob may collect and use data, including advertising IDs (such as Google Advertising ID), device information, and location data, to provide personalized ads.
+- You can manage your ad preferences or opt-out of personalized advertising through your device settings.
+- For more information on how Google uses your data, please review Google's Privacy Policy at: https://policies.google.com/privacy
+
+4. Data Security
+We use administrative, technical, and physical security measures to help protect your information. However, please be aware that no data transmission over the internet or method of electronic storage is 100% secure.
+
+5. Children's Privacy
+Our App does not knowingly collect or solicit personal information from children under the age of 13. If we discover that we have collected personal information from a child under 13, we will delete that information immediately.
+
+6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the App. You are advised to review this Privacy Policy periodically for any changes.
+
+7. Contact Us
+If you have questions or comments about this Privacy Policy, please contact us through the app store contact details.
